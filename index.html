@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanza — student finance app</title>
+<meta name="description" content="Finanza is a simple finance app for university students: quick expense tracking, offline receipt scanning, monthly budgets and a clear dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+body{margin:0;background:#F5F6F1}
+a{color:#1E7A4C}a:hover{color:#145C38}
+.btn-primary:hover{background:#145C38 !important}
+.btn-ghost:hover{background:#E8EBE3 !important}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #15211B; background: #F5F6F1; min-height: 100vh">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #15211B">
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #1E7A4C; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">F</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px">Finanza</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; font-weight: 500">
+<a href="#features" style="color: #15211B; text-decoration: none">Features</a>
+<a href="#how" style="color: #15211B; text-decoration: none">How it works</a>
+<a href="#next" style="color: #15211B; text-decoration: none">What's next</a>
+<a href="#team" style="color: #15211B; text-decoration: none">Team</a>
+<a class="btn-primary" href="#download" style="background: #1E7A4C; color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Get the app</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 16px; display: inline-block; background: #F2B33D; color: #15211B; font-weight: 600; font-size: 14px; padding: 6px 14px; border-radius: 999px">Built by students, for students</p>
+<h1 style="margin: 0; font-size: clamp(40px, 6vw, 68px); line-height: 1.04; letter-spacing: -0.02em">Student life is expensive. Managing it shouldn't be.</h1>
+<p style="margin: 24px 0 0; font-size: 19px; line-height: 1.55; color: #45524B; max-width: 540px">Finanza is a simple finance app for university students. Log spending in seconds, scan receipts offline, set monthly budgets, and see exactly where your money goes.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
+<a class="btn-primary" href="https://code.cs.umanitoba.ca/3350/comp3350-fall2026/a01-group-1-project" target="_blank" rel="noopener" style="background: #1E7A4C; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600; font-size: 16px">Download Finanza</a>
+<a class="btn-ghost" href="#features" style="background: transparent; color: #15211B; text-decoration: none; padding: 15px 27px; border-radius: 999px; font-weight: 600; font-size: 16px; border: 1px solid #C9CFC3">See the features</a>
+</div>
+<p style="margin: 20px 0 0; font-size: 14px; color: #5A665F">Android · Works offline · Your data stays on your phone</p>
+</div>
+
+<div style="flex: 0 1 320px; display: flex; justify-content: center; margin: 0 auto">
+<div role="img" aria-label="Finanza dashboard showing monthly budget categories" style="width: 300px; background: #15211B; border-radius: 40px; padding: 12px; box-shadow: 0 30px 60px rgba(21,33,27,0.18)">
+<div style="background: #FFFFFF; border-radius: 30px; padding: 24px 18px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">Dashboard</span>
+<span style="font-size: 12px; color: #5A665F">December</span>
+</div>
+<div style="background: #1E7A4C; color: #FFFFFF; border-radius: 18px; padding: 16px">
+<div style="font-size: 12px; opacity: 0.9">Left to spend this month</div>
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 30px; margin-top: 4px">$412.50</div>
+<div style="font-size: 12px; opacity: 0.9">of $1,200.00 budget</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 13px">
+<div><div style="display: flex; justify-content: space-between"><span>Rent</span><span style="color: #5A665F">$600 / $600</span></div><div style="height: 8px; background: #E8EBE3; border-radius: 4px; margin-top: 6px"><div style="width: 100%; height: 8px; background: #1E7A4C; border-radius: 4px"></div></div></div>
+<div><div style="display: flex; justify-content: space-between"><span>Groceries</span><span style="color: #5A665F">$140 / $200</span></div><div style="height: 8px; background: #E8EBE3; border-radius: 4px; margin-top: 6px"><div style="width: 70%; height: 8px; background: #1E7A4C; border-radius: 4px"></div></div></div>
+<div><div style="display: flex; justify-content: space-between"><span>Food delivery</span><span style="color: #B4380A; font-weight: 600">$85 / $60</span></div><div style="height: 8px; background: #E8EBE3; border-radius: 4px; margin-top: 6px"><div style="width: 100%; height: 8px; background: #D9480F; border-radius: 4px"></div></div></div>
+<div><div style="display: flex; justify-content: space-between"><span>Monsters</span><span style="color: #5A665F">$38 / $40</span></div><div style="height: 8px; background: #E8EBE3; border-radius: 4px; margin-top: 6px"><div style="width: 95%; height: 8px; background: #F2B33D; border-radius: 4px"></div></div></div>
+</div>
+<div style="display: flex; gap: 8px">
+<span style="flex: 1; text-align: center; background: #15211B; color: #FFFFFF; border-radius: 12px; padding: 10px 0; font-size: 12px; font-weight: 600">+ Add</span>
+<span style="flex: 1; text-align: center; background: #E8EBE3; color: #15211B; border-radius: 12px; padding: 10px 0; font-size: 12px; font-weight: 600">Scan receipt</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #15211B; color: #F5F6F1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px">
+<h2 style="margin: 0; font-size: clamp(30px, 4vw, 44px); max-width: 720px; line-height: 1.1">Got paid last week. Already in the red?</h2>
+<p style="margin: 16px 0 40px; font-size: 18px; color: #C5CEC8; max-width: 620px; line-height: 1.55">Small purchases add up fast, and banking apps don't make it easy to see where it all went.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 240px; border: 1px solid #34443B; border-radius: 20px; padding: 24px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F2B33D">$40</div><div style="margin-top: 6px; color: #C5CEC8">on energy drinks</div></div>
+<div style="flex: 1 1 240px; border: 1px solid #34443B; border-radius: 20px; padding: 24px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F2B33D">$100</div><div style="margin-top: 6px; color: #C5CEC8">on groceries</div></div>
+<div style="flex: 1 1 240px; border: 1px solid #34443B; border-radius: 20px; padding: 24px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: #F2B33D">$60</div><div style="margin-top: 6px; color: #C5CEC8">on food delivery, somehow</div></div>
+</div>
+</div>
+</section>
+
+<section id="features" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.1">Everything you need, nothing you don't</h2>
+<p style="margin: 16px 0 48px; font-size: 18px; color: #45524B; max-width: 620px; line-height: 1.55">No accounting jargon and no spreadsheets. Just the tools a busy student actually uses.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 320px; background: #FFFFFF; border-radius: 24px; padding: 28px; border: 1px solid #E1E5DC">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F1E8; color: #1E7A4C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V7a5 5 0 0 1 10 0v4M5 11h14v10H5z"></path></svg></div>
+<h3 style="margin: 20px 0 8px; font-size: 21px">Your own private login</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55; font-size: 16px">Create an account and keep your budget behind your own login. Your roommates see nothing.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #FFFFFF; border-radius: 24px; padding: 28px; border: 1px solid #E1E5DC">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F1E8; color: #1E7A4C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></div>
+<h3 style="margin: 20px 0 8px; font-size: 21px">Add spending in seconds</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55; font-size: 16px">Enter the amount, pick the date, choose a category. It shows up in your budget right away.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #FFFFFF; border-radius: 24px; padding: 28px; border: 1px solid #E1E5DC">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F1E8; color: #1E7A4C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2M8 12h8"></path></svg></div>
+<h3 style="margin: 20px 0 8px; font-size: 21px">Scan receipts, even offline</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55; font-size: 16px">Point your camera at a receipt and Finanza reads the total and date on your phone. No Wi-Fi needed.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #FFFFFF; border-radius: 24px; padding: 28px; border: 1px solid #E1E5DC">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F1E8; color: #1E7A4C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v9l6 4M21 12a9 9 0 1 1-9-9"></path></svg></div>
+<h3 style="margin: 20px 0 8px; font-size: 21px">Monthly budgets with limits</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55; font-size: 16px">Split your budget into rent, groceries, food and more. Give each one a limit and change it any time.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #FFFFFF; border-radius: 24px; padding: 28px; border: 1px solid #E1E5DC">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F1E8; color: #1E7A4C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div>
+<h3 style="margin: 20px 0 8px; font-size: 21px">A dashboard that tells it straight</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55; font-size: 16px">Open the app to see what you spent in each category, how close you are to each limit, and what is left.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #FFFFFF; border-radius: 24px; padding: 28px; border: 1px solid #E1E5DC">
+<div style="width: 48px; height: 48px; border-radius: 14px; background: #E3F1E8; color: #1E7A4C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"></path></svg></div>
+<h3 style="margin: 20px 0 8px; font-size: 21px">Saved right on your phone</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55; font-size: 16px">Your data is stored on your device, so it is there when you come back. Deleting something asks first.</p>
+</div>
+
+</div>
+</section>
+
+<section style="background: #E8EBE3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="margin: 0 0 48px; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; max-width: 720px">Built from what students told us</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<figure style="flex: 1 1 260px; margin: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.5">“As someone who has little time, I want to easily add expenses and see them appear in my budget.”</blockquote>
+<figcaption style="font-size: 14px; font-weight: 600; color: #1E7A4C">→ Quick add &amp; receipt scanning</figcaption>
+</figure>
+
+<figure style="flex: 1 1 260px; margin: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.5">“As a student living with roommates, I want a personal login so my budget stays for my eyes only.”</blockquote>
+<figcaption style="font-size: 14px; font-weight: 600; color: #1E7A4C">→ Private accounts</figcaption>
+</figure>
+
+<figure style="flex: 1 1 260px; margin: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.5">“As a student, I want to set and adjust spending limits for each category so I don’t run out before the month ends.”</blockquote>
+<figcaption style="font-size: 14px; font-weight: 600; color: #1E7A4C">→ Monthly budgets</figcaption>
+</figure>
+
+<figure style="flex: 1 1 260px; margin: 0; background: #FFFFFF; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.5">“As a student, I want a visual breakdown of my spending against each budget so I know how much I have left.”</blockquote>
+<figcaption style="font-size: 14px; font-weight: 600; color: #1E7A4C">→ The dashboard</figcaption>
+</figure>
+
+</div>
+</div>
+</section>
+
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="margin: 0 0 48px; font-size: clamp(30px, 4vw, 44px); line-height: 1.1">Up and running in four steps</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 20px">
+
+<li style="flex: 1 1 240px; border-top: 3px solid #1E7A4C; padding-top: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #1E7A4C">Step 1</div>
+<h3 style="margin: 8px 0; font-size: 21px">Make your account</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55">Sign up and log in. Your data stays private.</p>
+</li>
+
+<li style="flex: 1 1 240px; border-top: 3px solid #1E7A4C; padding-top: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #1E7A4C">Step 2</div>
+<h3 style="margin: 8px 0; font-size: 21px">Set your budget</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55">Pick a monthly total and split it into categories with limits.</p>
+</li>
+
+<li style="flex: 1 1 240px; border-top: 3px solid #1E7A4C; padding-top: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #1E7A4C">Step 3</div>
+<h3 style="margin: 8px 0; font-size: 21px">Log or scan spending</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55">Type it in or snap the receipt. Either way takes seconds.</p>
+</li>
+
+<li style="flex: 1 1 240px; border-top: 3px solid #1E7A4C; padding-top: 20px">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; color: #1E7A4C">Step 4</div>
+<h3 style="margin: 8px 0; font-size: 21px">Check your dashboard</h3>
+<p style="margin: 0; color: #45524B; line-height: 1.55">See where your money went and what is left for the month.</p>
+</li>
+
+</ol>
+</section>
+
+<section id="next" style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px">
+<div style="background: #FFFFFF; border: 1px solid #E1E5DC; border-radius: 32px; padding: 48px 40px">
+<h2 style="margin: 0; font-size: clamp(28px, 3.5vw, 38px); line-height: 1.1">What's next for Finanza</h2>
+<p style="margin: 12px 0 32px; color: #45524B; font-size: 17px; line-height: 1.55; max-width: 620px">We're still building. Here's what's planned for upcoming releases.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px">
+
+<li style="background: #F5F6F1; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: 15px">Financial goals</li>
+
+<li style="background: #F5F6F1; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: 15px">Financial health ratios</li>
+
+<li style="background: #F5F6F1; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: 15px">Debt payment plans</li>
+
+<li style="background: #F5F6F1; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: 15px">Budget notifications</li>
+
+<li style="background: #F5F6F1; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: 15px">Shared expenses with roommates</li>
+
+<li style="background: #F5F6F1; border-radius: 999px; padding: 12px 20px; font-weight: 500; font-size: 15px">Spending heat map</li>
+
+</ul>
+</div>
+</section>
+
+<section id="team" style="background: #15211B; color: #F5F6F1">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<h2 style="margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.1">Meet the team</h2>
+<p style="margin: 16px 0 48px; font-size: 18px; color: #C5CEC8">COMP 3350 · Fall 2026 · Group 1</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 190px; border: 1px solid #34443B; border-radius: 24px; padding: 24px">
+<div style="width: 56px; height: 56px; border-radius: 50%; background: #F2B33D; color: #15211B; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">MB</div>
+<div style="margin-top: 16px; font-weight: 600; font-size: 18px">Moulik Bhatia</div>
+<div style="margin-top: 4px; color: #C5CEC8; font-size: 15px; line-height: 1.45">Pitched the original idea; helped with feature planning, database, backend &amp; testing; put together the video &amp; website</div>
+</div>
+
+<div style="flex: 1 1 190px; border: 1px solid #34443B; border-radius: 24px; padding: 24px">
+<div style="width: 56px; height: 56px; border-radius: 50%; background: #F2B33D; color: #15211B; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">MP</div>
+<div style="margin-top: 16px; font-weight: 600; font-size: 18px">Matt Peters</div>
+<div style="margin-top: 4px; color: #C5CEC8; font-size: 15px; line-height: 1.45">Project planning &amp; issue tracking, database &amp; transaction schema, project setup, README &amp; process docs, code cleanup &amp; bug fixes</div>
+</div>
+
+<div style="flex: 1 1 190px; border: 1px solid #34443B; border-radius: 24px; padding: 24px">
+<div style="width: 56px; height: 56px; border-radius: 50%; background: #F2B33D; color: #15211B; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">SS</div>
+<div style="margin-top: 16px; font-weight: 600; font-size: 18px">Sasha Singh</div>
+<div style="margin-top: 4px; color: #C5CEC8; font-size: 15px; line-height: 1.45">App architecture, dashboard (wireframe, UI &amp; database), transactions, date picker, architecture diagram</div>
+</div>
+
+<div style="flex: 1 1 190px; border: 1px solid #34443B; border-radius: 24px; padding: 24px">
+<div style="width: 56px; height: 56px; border-radius: 50%; background: #F2B33D; color: #15211B; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">SS</div>
+<div style="margin-top: 16px; font-weight: 600; font-size: 18px">Sage Stoddart</div>
+<div style="margin-top: 4px; color: #C5CEC8; font-size: 15px; line-height: 1.45">SQLite persistence, refactoring &amp; layer fixes, bug fixes, add-transaction UI, income rework</div>
+</div>
+
+<div style="flex: 1 1 190px; border: 1px solid #34443B; border-radius: 24px; padding: 24px">
+<div style="width: 56px; height: 56px; border-radius: 50%; background: #F2B33D; color: #15211B; display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">MT</div>
+<div style="margin-top: 16px; font-weight: 600; font-size: 18px">Miah Tayen</div>
+<div style="margin-top: 4px; color: #C5CEC8; font-size: 15px; line-height: 1.45">User accounts, login &amp; logout, app UI wireframe, navigation bar, budget categories</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="download" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; text-align: center">
+<h2 style="margin: 0 auto; font-size: clamp(32px, 5vw, 56px); line-height: 1.05; max-width: 800px">Spend smarter. Save more. Stay on top of it.</h2>
+<p style="margin: 20px auto 32px; font-size: 18px; color: #45524B; max-width: 560px; line-height: 1.55">We're a finance app, not a therapist. But we can show you where the money went.</p>
+<a class="btn-primary" href="https://code.cs.umanitoba.ca/3350/comp3350-fall2026/a01-group-1-project" target="_blank" rel="noopener" style="display: inline-block; background: #1E7A4C; color: #FFFFFF; text-decoration: none; padding: 18px 36px; border-radius: 999px; font-weight: 600; font-size: 17px">Download Finanza</a>
+</section>
+
+<footer style="border-top: 1px solid #D8DDD2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #5A665F">
+<span>© 2026 Finanza</span>
+<span>A COMP 3350 project · University of Manitoba</span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
